@@ -1,0 +1,46 @@
+name: Update NASA Architecture (www.nasa.gov/architecture/) Sitemap & Spreadsheets
+
+on:
+  schedule:
+    - cron: '0 0 * * 0' # Weekly on Sunday at 00:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  harvest-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Harvest NASA Moon to Mars Architecture portal & update sitemaps
+        run: python3 -u generate_nasa_architecture_sitemap.py
+
+      - name: Commit & push changes (zero-churn + 45-day keepalive)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            DAYS_SINCE_COMMIT=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+            if [ "$DAYS_SINCE_COMMIT" -ge 45 ]; then
+              echo "No sitemap changes, but last commit was ${DAYS_SINCE_COMMIT} days ago (>= 45d). Pushing empty keepalive commit."
+              git commit --allow-empty -m "chore(ci): 45-day keepalive to prevent GitHub Actions 60-day schedule auto-disable [skip ci]"
+              git push
+            else
+              echo "No changes detected in NASA Architecture portal (zero-churn verified, last commit ${DAYS_SINCE_COMMIT}d ago)."
+            fi
+          else
+            git commit -m "chore(architecture): automated NASA Moon to Mars Architecture sitemap update [skip ci]"
+            git push
+          fi

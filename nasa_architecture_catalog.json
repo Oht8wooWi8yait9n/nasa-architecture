@@ -1,0 +1,1865 @@
+{
+  "generated_at": "2026-12-17T20:25:38.798320+00:00",
+  "source_portal": "https://www.nasa.gov/architecture/",
+  "total_onyx_sitemap_urls": 153,
+  "total_direct_sitemap_urls": 153,
+  "total_pages": 9,
+  "total_documents": 144,
+  "documents_by_type": {
+    "pdf": 132,
+    "xlsx": 12
+  },
+  "documents_by_section": {
+    "Architecture Definition": 26,
+    "Historic Studies": 7,
+    "Standards": 9,
+    "Supplemental Reading": 4,
+    "White Papers": 37,
+    "Workshops": 61
+  },
+  "pages": [
+    {
+      "url": "https://www.nasa.gov/architecture-definition/",
+      "title": "Architecture Definition - NASA",
+      "section": "Architecture Definition",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture-historic-studies/",
+      "title": "Architecture Historic Studies - NASA",
+      "section": "Historic Studies",
+      "lastmod": "2026-11-04"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture-multimedia/",
+      "title": "Architecture Multimedia - NASA",
+      "section": "Multimedia",
+      "lastmod": "2026-11-04"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture-standards/",
+      "title": "Architecture Standards - NASA",
+      "section": "Standards",
+      "lastmod": "2026-11-04"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture-white-papers/",
+      "title": "Architecture White Papers - NASA",
+      "section": "White Papers",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture-workshops/",
+      "title": "Architecture Workshops - NASA",
+      "section": "Workshops",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "url": "https://www.nasa.gov/architecture/",
+      "title": "Architecture - NASA",
+      "section": "Architecture Overview",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy - NASA",
+      "section": "Architecture News & Updates",
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.nasa.gov/moontomarsarchitecture-supplementalreading/",
+      "title": "Moon to Mars Architecture - Supplemental Reading - NASA",
+      "section": "Supplemental Reading",
+      "lastmod": "2026-03-17"
+    }
+  ],
+  "documents": [
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20230002706/downloads/M2MADD_ESDMD-001(TP-20230002706).pdf",
+      "ext": "pdf",
+      "title": "Exploration Systems Development Mission Directorate (ESDMD) Moon-to-Mars Architecture Definition Document",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2026-10-31",
+      "year": "2026",
+      "size_bytes": 9193331
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-publication-083123.pdf",
+      "ext": "pdf",
+      "title": "Executive Overview",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2023-10-20",
+      "year": "2023",
+      "size_bytes": 7068398
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/m2m-objectives-mapping-table-acr22.xlsx",
+      "ext": "xlsx",
+      "title": "Objectives Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 84808,
+      "sheets": 6,
+      "rows": 730,
+      "html_rel_path": "spreadsheets/m2m-objectives-mapping-table-acr22.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/m2m-objectives-mapping-table-acr22.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/2023-moon-to-mars-architecture-executive-overview.pdf",
+      "ext": "pdf",
+      "title": "Executive Overview",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 13672781
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/acr23-acr-20240122-final-publish.xlsx",
+      "ext": "xlsx",
+      "title": "Objectives Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 329128,
+      "sheets": 9,
+      "rows": 7291,
+      "html_rel_path": "spreadsheets/acr23-acr-20240122-final-publish.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/acr23-acr-20240122-final-publish.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/rev-a-acr23-esdmd-001-m2madd.pdf",
+      "ext": "pdf",
+      "title": "Architecture Definition Document - Revision A",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2024-03-27",
+      "year": "2024",
+      "size_bytes": 74800085
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/2024-architecture-executive-overview.pdf",
+      "ext": "pdf",
+      "title": "Executive Overview",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 17159375
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-lat-final-20241202.xlsx",
+      "ext": "xlsx",
+      "title": "Lunar Objective Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-01-30",
+      "year": "2024",
+      "size_bytes": 380164,
+      "sheets": 14,
+      "rows": 7848,
+      "html_rel_path": "spreadsheets/acr24-lat-final-20241202.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/acr24-lat-final-20241202.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mat-final-20241031-2.xlsx",
+      "ext": "xlsx",
+      "title": "Mars Objective Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-01-30",
+      "year": "2024",
+      "size_bytes": 308174,
+      "sheets": 13,
+      "rows": 4929,
+      "html_rel_path": "spreadsheets/acr24-mat-final-20241031-2.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/acr24-mat-final-20241031-2.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/esdmd-001-add-rev-b.pdf",
+      "ext": "pdf",
+      "title": "Architecture Definition Document - Revision B",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-04-03",
+      "year": "2024",
+      "size_bytes": 12962377
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-driven-data-gaps.xlsx",
+      "ext": "xlsx",
+      "title": "Architecture-Driven Data Gaps",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 81896,
+      "sheets": 2,
+      "rows": 38,
+      "html_rel_path": "spreadsheets/2025-architecture-driven-data-gaps.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/2025-architecture-driven-data-gaps.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-driven-technology-gaps.xlsx",
+      "ext": "xlsx",
+      "title": "Architecture-Driven Technology Gaps",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 58209,
+      "sheets": 1,
+      "rows": 58,
+      "html_rel_path": "spreadsheets/2025-architecture-driven-technology-gaps.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/2025-architecture-driven-technology-gaps.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/2025-architecture-update-for-publication.pdf",
+      "ext": "pdf",
+      "title": "Architecture Update",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-31",
+      "year": "2025",
+      "size_bytes": 13228980
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/2025-lunar-objective-decomposition.xlsx",
+      "ext": "xlsx",
+      "title": "Lunar Objective Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 446208,
+      "sheets": 18,
+      "rows": 10901,
+      "html_rel_path": "spreadsheets/2025-lunar-objective-decomposition.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/2025-lunar-objective-decomposition.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/2025-mars-objective-decomposition.xlsx",
+      "ext": "xlsx",
+      "title": "Mars Objective Mapping Tables",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 150928,
+      "sheets": 7,
+      "rows": 4109,
+      "html_rel_path": "spreadsheets/2025-mars-objective-decomposition.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/2025-mars-objective-decomposition.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/add-revision-c-20251211.pdf",
+      "ext": "pdf",
+      "title": "Architecture Definition Document - Revision C",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 35306023
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/04/moon-base-architecture-users-guide.pdf",
+      "ext": "pdf",
+      "title": "Moon Base User's Guide",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/"
+      ],
+      "lastmod": "2026-07-01",
+      "year": "2026",
+      "size_bytes": 11243902
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/2026-architecture-update.pdf",
+      "ext": "pdf",
+      "title": "2026 Architecture Update",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 4962485
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-data-gaps.xlsx",
+      "ext": "xlsx",
+      "title": "Architecture-Driven Data Gaps",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 159406,
+      "sheets": 2,
+      "rows": 77,
+      "html_rel_path": "spreadsheets/hsmd-400-12172026-data-gaps.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/hsmd-400-12172026-data-gaps.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-lunar-objective-decomp.xlsx",
+      "ext": "xlsx",
+      "title": "Lunar Objective Decomposition",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 192915,
+      "sheets": 11,
+      "rows": 3643,
+      "html_rel_path": "spreadsheets/hsmd-400-12172026-lunar-objective-decomp.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/hsmd-400-12172026-lunar-objective-decomp.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-mars-objective-decomp.xlsx",
+      "ext": "xlsx",
+      "title": "Mars Objective Decomposition",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 150928,
+      "sheets": 7,
+      "rows": 4109,
+      "html_rel_path": "spreadsheets/hsmd-400-12172026-mars-objective-decomp.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/hsmd-400-12172026-mars-objective-decomp.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-technology-gaps.xlsx",
+      "ext": "xlsx",
+      "title": "Architecture-Driven Technology Gaps",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 78249,
+      "sheets": 1,
+      "rows": 58,
+      "html_rel_path": "spreadsheets/hsmd-400-12172026-technology-gaps.html",
+      "html_url": "https://oht8woowi8yait9n.github.io/nasa-architecture/spreadsheets/hsmd-400-12172026-technology-gaps.html"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-00-foundations.pdf",
+      "ext": "pdf",
+      "title": "Volume 00: Foundations",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 5796070
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-01-artemis.pdf",
+      "ext": "pdf",
+      "title": "Volume 01: Artemis",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 3893873
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-02-moon-base.pdf",
+      "ext": "pdf",
+      "title": "Volume 02: Moon Base",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 15772467
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-03-mars.pdf",
+      "ext": "pdf",
+      "title": "Volume 03: Mars",
+      "section": "Architecture Definition",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-definition/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 6300753
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/09/373665main_nasa-sp-2009-566.pdf",
+      "ext": "pdf",
+      "title": "Human Exploration of Mars Design Reference Architecture 5.0",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-04-06",
+      "year": "2015",
+      "size_bytes": 3881119
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/09/373667main_nasa-sp-2009-566-add.pdf",
+      "ext": "pdf",
+      "title": "Human Exploration of Mars Design Reference Architecture 5.0, Addendum",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-04-06",
+      "year": "2015",
+      "size_bytes": 34049178
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/09/nasa-sp-2009-566-add2.pdf",
+      "ext": "pdf",
+      "title": "Human Exploration of Mars Design Reference Architecture 5.0, Addendum #2",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-04-06",
+      "year": "2015",
+      "size_bytes": 62265553
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/1989-11-nasa-90-day-study-on-lunar-mars-expl.pdf",
+      "ext": "pdf",
+      "title": "Report of the 90-Day Study on Human Exploration of the Moon and Mars",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-11-11",
+      "year": "2023",
+      "size_bytes": 12151977
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/1991-05-synthesis-group-america-at-the-threshold-sei-rpt.pdf",
+      "ext": "pdf",
+      "title": "America at the Threshold: America's Space Exploration Initiative",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-11-11",
+      "year": "2023",
+      "size_bytes": 42020883
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/1997-07-jsc-mars-ref-mission-1.0-nasa-sp-6107.pdf",
+      "ext": "pdf",
+      "title": "Human Exploration of Mars: The Reference Mission of the NASA Mars Exploration Study Team",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-11-11",
+      "year": "2023",
+      "size_bytes": 7629823
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/1998-06-jsc-mars-ref-mission-3.0-nasa-sp-6107-addendum.pdf",
+      "ext": "pdf",
+      "title": "Reference Mission Version 3.0 Addendum to the Human Exploration of Mars: The Reference Mission of the NASA Mars Exploration Study Team",
+      "section": "Historic Studies",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-historic-studies/"
+      ],
+      "lastmod": "2023-11-11",
+      "year": "2023",
+      "size_bytes": 1114197
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/ISPSIS-RevA-20220727-2.pdf",
+      "ext": "pdf",
+      "title": "Power",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1466646
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/avionics_baseline_final_3-2019.pdf",
+      "ext": "pdf",
+      "title": "Avionics",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 526532
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/eclss_baseline_final_3-2019.pdf",
+      "ext": "pdf",
+      "title": "ECLSS",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 673266
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/rendezvous_baseline_final_3-2019.pdf",
+      "ext": "pdf",
+      "title": "Rendezvous",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1545430
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/robotic_baseline_final_3-2019.pdf",
+      "ext": "pdf",
+      "title": "Robotics",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1675946
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/software_baseline_final_9-2020.pdf",
+      "ext": "pdf",
+      "title": "Software",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 319571
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2024/02/thermal_baseline_final_8-2019.pdf",
+      "ext": "pdf",
+      "title": "Thermal",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 620971
+    },
+    {
+      "url": "https://internationaldeepspacestandards.com/wp-content/uploads/2025/03/M2M-30202-ICSIS_RevB_Final.pdf",
+      "ext": "pdf",
+      "title": "Communications",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2025-03-17",
+      "year": "2025",
+      "size_bytes": 2489117
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/01/m2m-idss-idd-rev-g-clean-1-23-2026.pdf",
+      "ext": "pdf",
+      "title": "Docking",
+      "section": "Standards",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-standards/"
+      ],
+      "lastmod": "2026-01-28",
+      "year": "2026",
+      "size_bytes": 3340515
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2022/09/m2m-objectives-exec-summary.pdf",
+      "ext": "pdf",
+      "title": "NASA's Moon to Mars Objectives",
+      "section": "Supplemental Reading",
+      "source_pages": [
+        "https://www.nasa.gov/moontomarsarchitecture-supplementalreading/"
+      ],
+      "lastmod": "2023-04-06",
+      "year": "2022",
+      "size_bytes": 3393404
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/m2m_strategy_and_objectives_development.pdf",
+      "ext": "pdf",
+      "title": "NASA's Moon to Mars Strategy and Objectives Development",
+      "section": "Supplemental Reading",
+      "source_pages": [
+        "https://www.nasa.gov/moontomarsarchitecture-supplementalreading/"
+      ],
+      "lastmod": "2023-05-23",
+      "year": "2023",
+      "size_bytes": 24604561
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/deepspace-exploration-plans-071122.pdf",
+      "ext": "pdf",
+      "title": "NASA's Deep Space Exploration Plans",
+      "section": "Supplemental Reading",
+      "source_pages": [
+        "https://www.nasa.gov/moontomarsarchitecture-supplementalreading/"
+      ],
+      "lastmod": "2023-10-20",
+      "year": "2023",
+      "size_bytes": 6239809
+    },
+    {
+      "url": "https://www3.nasa.gov/sites/default/files/atoms/files/artemis-iii-science-definition-report-12042020c.pdf",
+      "ext": "pdf",
+      "title": "Artemis III Science Definition Team Report",
+      "section": "Supplemental Reading",
+      "source_pages": [
+        "https://www.nasa.gov/moontomarsarchitecture-supplementalreading/"
+      ],
+      "lastmod": "2023-09-21",
+      "year": "2023",
+      "size_bytes": 28698288
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250010948/downloads/ACR25%20-%20WP%20-%20Lunar%20Power%20Strategy.pdf",
+      "ext": "pdf",
+      "title": "Integrated Lunar Power Strategy Considerations",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2026-11-01",
+      "year": "2026",
+      "size_bytes": 1317704
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250010949/downloads/ACR25%20-%20WP%20-%20Planetary%20Protection.pdf",
+      "ext": "pdf",
+      "title": "Architecture-Driven Planetary Protection Considerations",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2026-10-30",
+      "year": "2026",
+      "size_bytes": 731205
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250010953/downloads/ACR25%20-%20WP%20-%20FE%20CPNT%20v2.pdf",
+      "ext": "pdf",
+      "title": "Communications and Navigation Needs for the Foundational Exploration Segment",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2026-10-31",
+      "year": "2026",
+      "size_bytes": 7105322
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-wp-gateway-the-cislunar-springboard.pdf",
+      "ext": "pdf",
+      "title": "Gateway: The Cislunar Springboard for International and Sustainable Deep Space Exploration",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 498440
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-wp-mars-forward-capabilities-at-the-moon-0.pdf",
+      "ext": "pdf",
+      "title": "Mars-Forward Capabilities to be Tested at the Moon",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 161072
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-wp-mars-transportation.pdf",
+      "ext": "pdf",
+      "title": "Mars Transportation",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 1008875
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-wp-why-lunar-south-polar-region.pdf",
+      "ext": "pdf",
+      "title": "Why Artemis will Focus on the Lunar South Pole Region",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 2036113
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr22-wp-why-nrho-the-artemis-orbit.pdf",
+      "ext": "pdf",
+      "title": "Why NRHO: The Artemis Orbit",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 1088862
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/analytical-capabilities-in-situ-versus-mass-of-returned-lunar-samples.pdf",
+      "ext": "pdf",
+      "title": "Analytical Capabilities In-situ vs. Returned",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 777348
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/exploration-lessons-from-the-international-space-station.pdf",
+      "ext": "pdf",
+      "title": "Exploration Lessons Learned from the Space Station",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-26",
+      "year": "2024",
+      "size_bytes": 648092
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/human-health-and-performance.pdf",
+      "ext": "pdf",
+      "title": "Human Health and Performance for Mars Missions",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-04-04",
+      "year": "2024",
+      "size_bytes": 950920
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/lunar-communications-and-navigation-architecture.pdf",
+      "ext": "pdf",
+      "title": "Lunar Communications and Navigation Architecture",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 1811398
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/lunar-logistics-drivers-and-needs.pdf",
+      "ext": "pdf",
+      "title": "Lunar Logistics Drivers and Needs",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-24",
+      "year": "2024",
+      "size_bytes": 890327
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/lunar-site-selection.pdf",
+      "ext": "pdf",
+      "title": "Lunar Site Selection",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-07-23",
+      "year": "2024",
+      "size_bytes": 964467
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/mars-communications-disruption-and-delay.pdf",
+      "ext": "pdf",
+      "title": "Mars Communications Disruption and Delay",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 1075626
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/mars-mission-abort-considerations.pdf",
+      "ext": "pdf",
+      "title": "Mars Mission Abort Considerations",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-26",
+      "year": "2024",
+      "size_bytes": 1330058
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/mars-surface-power-generation-challenges-and-considerations.pdf",
+      "ext": "pdf",
+      "title": "Mars Surface Power Generation",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-10",
+      "year": "2024",
+      "size_bytes": 656621
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/round-trip-mars-mission-mass-challenges.pdf",
+      "ext": "pdf",
+      "title": "Round-Trip Mars Mission Mass Challenges",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-26",
+      "year": "2024",
+      "size_bytes": 1488787
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/safe-and-precise-landing-at-lunar-sites.pdf",
+      "ext": "pdf",
+      "title": "Safe and Precise Landing at Lunar Sites",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 852343
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/surface-eva-architectural-drivers.pdf",
+      "ext": "pdf",
+      "title": "Surface Extravehicular Activity Architectural Drivers",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-01-23",
+      "year": "2024",
+      "size_bytes": 1554678
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/06/acr24-lunar-mobility-drivers-and-needs.pdf",
+      "ext": "pdf",
+      "title": "Lunar Mobility Drivers and Needs",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-06-27",
+      "year": "2024",
+      "size_bytes": 1391844
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/06/acr24-lunar-surface-cargo.pdf",
+      "ext": "pdf",
+      "title": "Lunar Surface Cargo",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-08-23",
+      "year": "2024",
+      "size_bytes": 2256261
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-architecture-technology-gaps.pdf",
+      "ext": "pdf",
+      "title": "Architecture-Driven Technology Gaps",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2025-06-25",
+      "year": "2024",
+      "size_bytes": 1283135
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-artemis-enables-priority-science.pdf",
+      "ext": "pdf",
+      "title": "Priority Science Enabled through Architecture",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 250072
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-humans-in-space-accomplish-objectives.pdf",
+      "ext": "pdf",
+      "title": "Humans in Space to Accomplish Science Objectives",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 410968
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-international-partnerships.pdf",
+      "ext": "pdf",
+      "title": "International Partnerships",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 867125
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-lunar-reference-frames.pdf",
+      "ext": "pdf",
+      "title": "Lunar Reference Frames",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 410185
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-ascent-propellant-considerations.pdf",
+      "ext": "pdf",
+      "title": "Mars Ascent Propellant Considerations",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-17",
+      "year": "2024",
+      "size_bytes": 1314118
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-crew-complement.pdf",
+      "ext": "pdf",
+      "title": "Mars Crew Complement Considerations",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 759938
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-edl-challenges.pdf",
+      "ext": "pdf",
+      "title": "Mars Entry, Descent, and Landing Challenges",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2025-01-21",
+      "year": "2024",
+      "size_bytes": 2407058
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-mars-surface-power-decision.pdf",
+      "ext": "pdf",
+      "title": "Mars Surface Power Technology Decision",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 820901
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-responsible-exploration.pdf",
+      "ext": "pdf",
+      "title": "Responsible Exploration",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2024-12-13",
+      "year": "2024",
+      "size_bytes": 340324
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/acr25-wp-architecture-definition-v3.pdf",
+      "ext": "pdf",
+      "title": "Architecture Definition",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 4326376
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/acr25-wp-data-gaps-v3.pdf",
+      "ext": "pdf",
+      "title": "Architecture-Driven Data Gaps",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 2066490
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/12/acr25-wp-why-moon-and-mars-v2.pdf",
+      "ext": "pdf",
+      "title": "Why Moon and Mars: Building an Evolutionary Architecture",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/"
+      ],
+      "lastmod": "2025-12-12",
+      "year": "2025",
+      "size_bytes": 1366356
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/white-paper-12172026-science-objectives.pdf",
+      "ext": "pdf",
+      "title": "White Paper: Science Objectives",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 4709094
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/white-paper-12172026-utilization-long-poles.pdf",
+      "ext": "pdf",
+      "title": "White Paper: Utilization Long Poles",
+      "section": "White Papers",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-white-papers/",
+        "https://www.nasa.gov/architecture/"
+      ],
+      "lastmod": "2026-12-17",
+      "year": "2026",
+      "size_bytes": 2839294
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/acr-products.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: ACR Products",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 7668089
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/gateway-cislunar-springboard.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: Gateway - The Cislunar Springboard",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 10220770
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/human-lunar-return.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Human Lunar Return",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 2878563
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/m2m-architecture-industry-webinar-may-22-2023.pdf",
+      "ext": "pdf",
+      "title": "Webinar Briefing Package",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 6246114
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/mars-forward-capabilities-moon.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: Mars-Forward Capabilities at the Moon",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 5364598
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/mars-transportation.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: Mars Transportation",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 4027170
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/mission-directorates-panel.pdf",
+      "ext": "pdf",
+      "title": "Mission Directorate Panel",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 9503854
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/nrho-artemis-orbit.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: NRHO - The Artemis Orbit",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 2813916
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/science-objectives-progress.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Science Objectives Progress",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 896375
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/south-pole.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: Why Artemis Will Focus on the Lunar South Pole",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 5478579
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/systems-analysis-architecture-drivers.pdf",
+      "ext": "pdf",
+      "title": "White Paper Presentation: Systems Analysis of Architectural Drivers",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 3312836
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/10/technology-infrastructure.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Technology Infrastructure",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-10-18",
+      "year": "2023",
+      "size_bytes": 6946785
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/11/architecture-processs-overview.pdf",
+      "ext": "pdf",
+      "title": "Architecture Process Overview",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2023-11-03",
+      "year": "2023",
+      "size_bytes": 9892265
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/01-2024-architecture-workshop-architecture-overview-and-updates.pdf",
+      "ext": "pdf",
+      "title": "Architecture Overview and Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 3274114
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/02-2024-architecture-workshop-moon-to-mars-program-office-updates.pdf",
+      "ext": "pdf",
+      "title": "Moon to Mars Program Office Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 4874467
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/03-2024-architecture-workshop-mission-directorate-panel.pdf",
+      "ext": "pdf",
+      "title": "Mission Directorate Panel",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 2500083
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/04-2024-architecture-workshop-breakout-session-element-initiation.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Element Initiation",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 775139
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/05-2024-architecture-workshop-breakout-session-foundational-exploration.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Foundational Exploration",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1522949
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/06-2024-architecture-workshop-breakout-session-technology-and-infrastructure.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Technology and Infrastructure",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1645220
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/07-2024-architecture-workshop-breakout-session-mars-science-and-architecture.pdf",
+      "ext": "pdf",
+      "title": "Breakout Session: Mars Science and Architecture",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 549636
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/08-2024-architecture-workshop-white-paper-human-health-and-peformance.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Human Health and Performance",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 2368299
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/09-2024-architecture-workshop-white-paper-mars-decisions.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Decisions",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 3609325
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/10-2024-architecture-workshop-white-paper-mars-challenges.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Challenges",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-27",
+      "year": "2024",
+      "size_bytes": 3651062
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/11-2024-architecture-workshop-white-paper-space-station-lessons-learned.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Space Station Lessons Learned",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1688355
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/12-2024-architecture-workshop-white-paper-lunar-logistics.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Lunar Logistics",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1393230
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/13-2024-architecture-workshop-white-paper-in-situ-vs-sample-return.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: In-Site Analysis vs. Sample Return",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 1860428
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/14-2024-architecture-workshop-white-paper-surface-eva-drivers.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Surface EVA Drivers",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-02-23",
+      "year": "2024",
+      "size_bytes": 2494195
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/02/15-2024-architecture-workshop-white-paper-lunar-site-selection.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Lunar Site Selection",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2024-07-23",
+      "year": "2024",
+      "size_bytes": 964467
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-architecture-101.pdf",
+      "ext": "pdf",
+      "title": "Architecture 101",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 3539427
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-architecture-updates.pdf",
+      "ext": "pdf",
+      "title": "Architecture Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 2015153
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-foundational-exploration-gaps.pdf",
+      "ext": "pdf",
+      "title": "Foundational Exploration Gaps",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 1978522
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-moon-to-mars-program-office-updates.pdf",
+      "ext": "pdf",
+      "title": "Moon to Mars Program Office Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 3784269
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-panels-and-roundtables.pdf",
+      "ext": "pdf",
+      "title": "Panel and Roundtable Discussions",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 5673604
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-paths-to-partnership.pdf",
+      "ext": "pdf",
+      "title": "Paths to Partnership",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 2337837
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-architecture-driven-technology-gaps.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Architecture-Driven Technology Gaps",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 843244
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-exploration-enables-science.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Exploration Enables Science",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 1076027
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-lunar-logistics-and-mobility.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Lunar Mobility and Logistics",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 1051773
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-mars-crew-complement.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Crew Complement",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 1087344
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/2025-ia-workshop-wp-mars-surface-power.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Surface Power",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-14",
+      "year": "2025",
+      "size_bytes": 1563791
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch01-architecture-updates.pdf",
+      "ext": "pdf",
+      "title": "Architecture Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 12021785
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch02-architecture-101.pdf",
+      "ext": "pdf",
+      "title": "Architecture 101",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 12521805
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch03-panels-and-roundtables.pdf",
+      "ext": "pdf",
+      "title": "Panels and Roundtables",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 14388091
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch04-foundational-exploration-gaps.pdf",
+      "ext": "pdf",
+      "title": "Foundational Exploration Gaps",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 6337884
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch05-m2mpo-updates.pdf",
+      "ext": "pdf",
+      "title": "Moon to Mars Program Office Updates",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 17907837
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch06-international-parterships.pdf",
+      "ext": "pdf",
+      "title": "International Partnerships",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 10918173
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch07-wp-mars-surface-power.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Surface Power",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 6366698
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch08-wp-mars-crew-complement.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Crew Complement",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 5063995
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch09-wp-human-exploration.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Exploration Enables Science",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 3832807
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch10-wp-logistics-mobility-cargo.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Logistics, Mobility, and Cargo",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 4770108
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch11-wp-tech-gaps.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Architecture-Driven Technology Gaps",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 3892158
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/02/iparch12-wp-mars-edl.pdf",
+      "ext": "pdf",
+      "title": "White Paper Briefing: Mars Entry, Descent, and Landing",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2025-02-26",
+      "year": "2025",
+      "size_bytes": 7636061
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/01/industry-and-academia-for-export-control-v3.pdf",
+      "ext": "pdf",
+      "title": "Industry and Academia",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-01-29",
+      "year": "2026",
+      "size_bytes": 49879629
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-asa.pdf",
+      "ext": "pdf",
+      "title": "Australian Space Agency",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 906053
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-asi.pdf",
+      "ext": "pdf",
+      "title": "Italian Space Agency",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 4417064
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-cnes.pdf",
+      "ext": "pdf",
+      "title": "CNES (France)",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 1728497
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-esa.pdf",
+      "ext": "pdf",
+      "title": "European Space Agency",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 7324024
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-gista.pdf",
+      "ext": "pdf",
+      "title": "GISTDA (Thailand)",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 24328226
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-kasa.pdf",
+      "ext": "pdf",
+      "title": "Korea AeroSpace Administration",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 2811740
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-lsa.pdf",
+      "ext": "pdf",
+      "title": "Luxembourg Space Agency",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 4124959
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/ip-uksa.pdf",
+      "ext": "pdf",
+      "title": "United Kingdom Space Agency",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-09",
+      "year": "2026",
+      "size_bytes": 5290976
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/workshop-presentations-international-for-website.pdf",
+      "ext": "pdf",
+      "title": "International Partners",
+      "section": "Workshops",
+      "source_pages": [
+        "https://www.nasa.gov/architecture-workshops/"
+      ],
+      "lastmod": "2026-03-02",
+      "year": "2026",
+      "size_bytes": 60982186
+    }
+  ]
+}
